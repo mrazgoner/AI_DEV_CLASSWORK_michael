@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { StudentComponent } from './student';
+import { StudentComponent } from './student.component';
 
 describe('Student', () => {
   let component: StudentComponent;
@@ -7,7 +7,7 @@ describe('Student', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [StudentComponent],
+      imports: [StudentComponent],
     }).compileComponents();
 
     fixture = TestBed.createComponent(StudentComponent);

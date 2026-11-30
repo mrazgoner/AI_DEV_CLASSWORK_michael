@@ -8,6 +8,6 @@ import { StudentComponent } from './student/student.component';
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
 })
-export class App {
+export class AppComponent {
   protected readonly title = signal('frontend');
 }

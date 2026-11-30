@@ -5,7 +5,7 @@ import { Student } from '../../../shared/models/student.model';
 
 
 @Injectable({ providedIn: 'root' })
-export class Students {
+export class StudentsService {
 
 private http: HttpClient = inject(HttpClient);
 

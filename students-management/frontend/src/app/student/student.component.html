@@ -1,7 +1,7 @@
 <h2>Students</h2>
 
 <ul>
-    @for (student of students; track student.id) {
+    @for (student of students(); track student.id) {
         <li>
             {{ student.name }} — {{ student.grades }}
         </li>
