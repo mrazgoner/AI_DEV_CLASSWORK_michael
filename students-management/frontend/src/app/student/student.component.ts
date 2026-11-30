@@ -1,7 +1,7 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Students } from '../students.service';
-import { Student } from '../models/student.model';
+import { Student } from '../../../shared/models/student.model';
 
 @Component({
   imports: [CommonModule],

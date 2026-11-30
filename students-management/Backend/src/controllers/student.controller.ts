@@ -1,6 +1,6 @@
 import { Request, Response } from 'express';
-import { Student } from '../models/Student';
-import { students } from '../data/students';    
+import { Student } from '../../../shared/models/student.model';
+import { students } from '../data/students.data';    
 
 export function getStudents(req: Request, res: Response) {
     res.json(students);

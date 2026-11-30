@@ -1,4 +1,4 @@
-import { Student } from '../models/Student';
+import { Student } from '../../../shared/models/student.model';
 
 export const students: Student[] = [
     { id: 1, name: 'Alice', grades: [85, 90, 78] },
