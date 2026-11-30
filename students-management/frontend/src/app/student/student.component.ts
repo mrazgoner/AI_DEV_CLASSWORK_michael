@@ -1,14 +1,14 @@
 import { Component, OnInit, inject } from '@angular/core';
-import { CommonModule } from '@angular/common'; 
-import { Students } from '../students';
+import { CommonModule } from '@angular/common';
+import { Students } from '../students.service';
 import { Student } from '../../models/Student';
-  
+
 @Component({
   imports: [CommonModule],
   standalone: true,
   selector: 'app-student',
-  styleUrl: './student.scss',
-  templateUrl: './student.html',
+  styleUrl: './student.component.scss',
+  templateUrl: './student.component.html',
 })
 export class StudentComponent implements OnInit {
    private studentsService = inject(Students);
